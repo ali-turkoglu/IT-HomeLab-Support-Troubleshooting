@@ -3,7 +3,7 @@
 > **Part 5 of the IT-HomeLab Series**  
 > **Investigate · Resolve · Verify · Document**
 >
-> **Status:** 📘 Two support cases published
+> **Status:** 📘 Three support cases published
 
 ## About This Project
 
@@ -81,6 +81,7 @@ I will add each completed case below with a link and a short English description
 |:---|:---|:---|
 | [001](cases/001-domain-logon.md) | Windows domain logon | A support simulation with AD account checks, domain and user-specific password policies, and GLPI documentation and closure. No actual account unlock or logon test was performed. |
 | [002](cases/002-dns-name-resolution.md) | DNS name resolution | A DNS and DHCP support simulation with connectivity checks, a proposed solution for incorrect DHCP settings, and GLPI ticket closure. No network configuration was changed. |
+| [003](cases/003-bitlocker-intune.md) | BitLocker with Microsoft Intune | I deployed BitLocker to a Windows 11 VM, removed two installation ISOs that blocked silent encryption, and verified the encrypted drive and recovery key backup to Microsoft Entra ID. |
 
 ## License
 
